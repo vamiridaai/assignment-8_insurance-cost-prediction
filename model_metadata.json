@@ -1,0 +1,28 @@
+{
+  "model_type": "RandomForestRegressor",
+  "training_date": "2026-04-20 04:06:27",
+  "features": [
+    "age",
+    "bmi",
+    "children",
+    "sex_male",
+    "smoker_yes",
+    "region_northwest",
+    "region_southeast",
+    "region_southwest",
+    "age_smoker_interaction",
+    "bmi_smoker_interaction",
+    "age_squared",
+    "bmi_squared",
+    "age_bmi_interaction"
+  ],
+  "performance": {
+    "r2_score": -0.6447642863393694,
+    "rmse": 9613.034830667655,
+    "mae": 8252.357292407409,
+    "mape": 144.22100840150011
+  },
+  "n_estimators": 200,
+  "max_depth": 10,
+  "sample_size": 24
+}
